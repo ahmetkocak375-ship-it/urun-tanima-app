@@ -1,1 +1,5 @@
 
+gradio
+ultralytics
+opencv-python-headless
+
